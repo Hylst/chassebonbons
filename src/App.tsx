@@ -374,6 +374,9 @@ export default function App() {
         <span>ℹ️</span>
         <span className="hidden sm:inline">Infos</span>
       </button>
+      <div className="pointer-events-none fixed bottom-1 left-2 z-[90] text-[10px] text-slate-300/70">
+        Graphismes générés par IA
+      </div>
       <InfoModal isOpen={showInfo} onClose={() => setShowInfo(false)} />
     </div>
   );

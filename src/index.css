@@ -117,6 +117,3 @@ body {
   outline: 2px solid #fff;
   outline-offset: 2px;
 }
-
-/* Accessibilite mobile : le pinch zoom reste possible sur la surface de jeu. */
-canvas, svg.touch-none { touch-action: pinch-zoom !important; }
